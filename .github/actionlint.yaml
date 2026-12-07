@@ -1,3 +1,4 @@
+---
 # Managed by github-manager (rule actionlint-config); changes here are overwritten.
 # Custom labels of the org-level self-hosted runners, so actionlint accepts them.
 # Keep in sync with workflow_runs_on of the self_hosted_runners rule.
