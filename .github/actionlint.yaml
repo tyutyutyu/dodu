@@ -4,4 +4,7 @@
 # Keep in sync with workflow_runs_on of the self_hosted_runners rule.
 self-hosted-runner:
   labels:
+    - build
+    - stargazer
+    - valiant
     - zhukov
